@@ -25,30 +25,35 @@
 - Poziomy, które cena musi przebić, żeby iść wyżej.
 - Koszty posiadaczy i inne ważne strefy.
 
-## 5. Co może pchać cenę w górę / w dół
+## 5. Dźwignia i przelewarowanie
+- Prosty opis ryzyka z dźwigni (BTC i SOL osobno).
+- Co się dzieje z otwartymi pozycjami.
+- Czy może znacząco wpłynąć na cenę (tak/nie + krótkie uzasadnienie).
+
+## 6. Co może pchać cenę w górę / w dół
 ### Za wzrostem
 - Proste fakty.
 
 ### Za spadkiem
 - Proste fakty.
 
-## 6. Co mówią analitycy
+## 7. Co mówią analitycy
 - Krótkie podsumowanie wypowiedzi kluczowych analityków (z datą lub okresem).
 - Ogólny wniosek z ich wypowiedzi.
 - Jeśli brak nowych wypowiedzi — napisać to wprost.
 
-## 7. Scenariusze
+## 8. Scenariusze
 ### Najbardziej prawdopodobny
 ### Jeśli ma iść w górę
 ### Jeśli ma iść w dół
 ### Scenariusz sprzeczny z nastrojami (opcjonalnie)
 
-## 8. Czego brakuje
+## 9. Czego brakuje
 - Skąd pochodzą dane.
 - Czego nie udało się sprawdzić.
 - Które dane są starsze niż 48 godzin.
 
-## 9. Podsumowanie
+## 10. Podsumowanie
 - Obszerniejsze (kilka zdań / akapitów).
 - Połączenie danych on-chain, analityków, krótkoterminowych czynników i poziomów.
 - Warunki, przy których obraz się zmienia.
