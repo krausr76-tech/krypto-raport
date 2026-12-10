@@ -32,18 +32,26 @@
 ### Za spadkiem
 - Proste fakty.
 
-## 6. Scenariusze
+## 6. Co mówią analitycy
+- Krótkie podsumowanie wypowiedzi kluczowych analityków (z datą lub okresem).
+- Ogólny wniosek z ich wypowiedzi.
+- Jeśli brak nowych wypowiedzi — napisać to wprost.
+
+## 7. Scenariusze
 ### Najbardziej prawdopodobny
 ### Jeśli ma iść w górę
 ### Jeśli ma iść w dół
+### Scenariusz sprzeczny z nastrojami (opcjonalnie)
 
-## 7. Czego brakuje
+## 8. Czego brakuje
 - Skąd pochodzą dane.
 - Czego nie udało się sprawdzić.
 - Które dane są starsze niż 48 godzin.
 
-## 8. Podsumowanie
-- 2–4 proste zdania.
+## 9. Podsumowanie
+- Obszerniejsze (kilka zdań / akapitów).
+- Połączenie danych on-chain, analityków, krótkoterminowych czynników i poziomów.
+- Warunki, przy których obraz się zmienia.
 
 ---
 
