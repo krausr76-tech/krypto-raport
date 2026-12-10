@@ -18,7 +18,8 @@
 ## 2. Co mówią dane on-chain
 
 Rynek wygląda jakby szukał dna po dużych spadkach.  
-Cena jest nad kosztem długoterminowych posiadaczy, ale pod kosztem wszystkich. Większość monet jest nadal w stracie.
+Cena jest nad kosztem długoterminowych posiadaczy, ale pod kosztem wszystkich. Większość monet jest nadal w stracie.  
+Wskaźnik wartości rynkowej do zrealizowanej (MVRV) jest lekko poniżej 1, a zysk netto jest lekko ujemny. Około 45% monet jest w zysku.
 
 ## 3. Kluczowe liczby
 
@@ -30,13 +31,14 @@ Cena jest nad kosztem długoterminowych posiadaczy, ale pod kosztem wszystkich. 
 | Średni koszt wszystkich | ~51 400 $ | BlockHorizon / Explore21 |
 | Napływ do ETF BTC (wczoraj) | +177 mln $ | SoSoValue |
 | Indeks strachu | 5 | alternative.me |
+| Likwidacje short vs long (24h) | 286 mln $ vs 163 mln $ | ByKaranteli |
 
 ## 4. Ważne poziomy
 
 **Bitcoin**
 - Jeśli spadnie poniżej **48 400–48 500 $** — może iść niżej.
-- Mocniejsze wsparcie: **47 400 $** (koszt długoterminowych).
-- Żeby iść wyżej, musi wrócić powyżej **50 400 $**, a mocniej powyżej **51 100–51 400 $**.
+- Mocniejsze wsparcie: **47 400 $** (koszt długoterminowych posiadaczy).
+- Żeby iść wyżej, musi wrócić powyżej **50 400 $**, a mocniej powyżej **51 100–51 400 $** (wczorajszy szczyt i średni koszt wszystkich monet).
 
 **Solana**
 - Wsparcie: 60,2 $ i 58,9 $.
@@ -45,40 +47,61 @@ Cena jest nad kosztem długoterminowych posiadaczy, ale pod kosztem wszystkich. 
 ## 5. Co może pchać cenę w górę / w dół
 
 **Za wzrostem**
-- Trzeci dzień z rzędu pieniądze wpływają do funduszy ETF na Bitcoin.
+- Trzeci dzień z rzędu pieniądze wpływają do funduszy ETF na Bitcoin (+177 mln $ wczoraj).
 - Cena jest nad kosztem długoterminowych posiadaczy.
 - W ciągu doby więcej pozycji na spadek zostało zamkniętych niż na wzrost.
+- Dane on-chain wskazują na strefę szukania dna.
 
 **Za spadkiem**
 - Wczorajszy wzrost nie utrzymał się po decyzji Fed.
-- Fed może dalej podnosić stopy w przyszłym roku.
+- Fed może dalej podnosić stopy w przyszłym roku (sygnał CNBC).
 - Dziś wychodzą dane o inflacji — jeśli będą wyższe niż oczekiwano, cena może spaść.
-- Górnicy przenieśli dużą ilość starych bitcoinów (nie wiadomo, czy trafiły na giełdy).
+- Górnicy przenieśli dużą ilość starych bitcoinów (5 185 BTC) — nie wiadomo, czy trafiły na giełdy.
+- Na Solanie spadła podaż USDC (około 208 mln $).
 
-## 6. Scenariusze
+## 6. Co mówią analitycy
+
+- **Benjamin Cowen**: typowo akumuluje się Bitcoin, gdy cena jest pod średnią ceną zakupu wszystkich monet. Wskazuje na ruch boczny / proces dna.
+- **Rekt Capital**: odbicie po kapitulacji buduje sufit formacji dna. Około 49 tys. $ to opór, dopóki nie zostanie przebity. Też wskazuje na ruch boczny.
+- **Michaël van de Poppe**: korekta nie wynika z zagrożenia kwantowego; podwyżka Fed była już w cenach. Brak jednoznacznej tezy po decyzji.
+- **Ali Martinez**: dna nie łapie się w jednym punkcie, wcześniej była długa konsolidacja. Ruch boczny / proces dna.
+- Inni (Checkmate, Willy Woo, PlanB): brak nowych wypowiedzi w ostatnich dniach.
+
+Ogólnie analitycy opisują proces dna i konsolidację, a nie szybki powrót wzrostów.
+
+## 7. Scenariusze
 
 **Najbardziej prawdopodobny**  
-Cena będzie się ruszać w bok z dużymi wahaniami (mniej więcej między 45 a 52 tys. $). Dziś dane o inflacji mogą mocno ruszyć rynek w dowolną stronę.
+Cena będzie się ruszać w bok z dużymi wahaniami (mniej więcej między 45 a 52 tys. $). Dziś dane o inflacji mogą mocno ruszyć rynek w dowolną stronę. On-chain i wypowiedzi analityków wspierają obraz konsolidacji / szukania dna.
 
 **Jeśli ma iść w górę**  
-Inflacja niższa niż oczekiwano + dalsze wpływy do ETF → powrót w okolice 50 400–51 400 $.
+Inflacja niższa niż oczekiwano + dalsze wpływy do ETF → powrót w okolice 50 400–51 400 $. Potwierdzenie: zamknięcie powyżej 50 400 $.
 
 **Jeśli ma iść w dół**  
-Spadek poniżej 48 400 $, a mocniej poniżej 47 400 $. Wyższa inflacja przyspieszy spadki.
+Spadek poniżej 48 400 $, a mocniej poniżej 47 400 $ (koszt długoterminowych). Wyższa inflacja przyspieszy spadki. Może dojść do dalszego delewarowania.
 
-## 7. Czego brakuje
+**Scenariusz sprzeczny z nastrojami**  
+Przy bardzo niskim strachu i trzech dniach napływów do ETF łagodne dane o inflacji mogłyby przedłużyć odbicie. Jednak skupisko pozycji na wzrost leży tuż pod obecną ceną, więc odbicie może być kruche.
 
-- Niektóre giełdy (Binance, Bybit) są zablokowane — brak pełnego obrazu pozycji.
+## 8. Czego brakuje
+
+- Niektóre giełdy (Binance, Bybit) są zablokowane — brak pełnego obrazu pozycji long/short.
 - Brak świeżych danych o premii na Coinbase.
 - Część danych on-chain jest z wczoraj.
+- Brak nowych wypowiedzi części analityków (Checkmate, Willy Woo, PlanB).
 
-## 8. Podsumowanie
+## 9. Podsumowanie
 
-Najbardziej prawdopodobny jest ruch boczny z dużymi wahaniami.  
-Dane on-chain wskazują na szukanie dna, ale wczorajszy wzrost nie utrzymał się.  
-Dziś dane o inflacji mogą mocno wpłynąć na to, co się stanie w najbliższych godzinach.
+Najbardziej prawdopodobny pozostaje ruch boczny z dużymi wahaniami w strefie około 45–52 tys. $.  
+Dane on-chain (cena nad kosztem długoterminowych, MVRV poniżej 1, niski procent monet w zysku) oraz wypowiedzi analityków (Cowen, Rekt Capital, Ali Martinez) opisują proces dna i konsolidację, a nie szybki powrót do wzrostów.  
+
+Krótkoterminowo trzy dni napływów do ETF stoją naprzeciw nocnego cofnięcia i twardszego tła po decyzji Fed. Dziś o 14:30 wychodzą dane o inflacji — to najbliższy katalizator, który może wzmocnić ruch w dowolną stronę.  
+
+Brak dwóch niezależnych potwierdzeń trwałego popytu kasowego, więc wczorajszego wzrostu nie traktujemy jako powrotu popytu. Dźwignia jest średnia, ale przybliżone skupisko pozycji na wzrost leży tuż pod ceną.  
+
+Obraz może się zmienić w górę po powrocie powyżej 50,4 tys. $ (mocniej powyżej 51,4 tys. $), a w dół po zejściu poniżej 47,4 tys. $ (mocniej poniżej 46,2 tys. $).
 
 ---
 
 **To nie jest rekomendacja kupna ani sprzedaży.**  
-Raport zawiera tylko obserwacje i scenariusze.
+Raport zawiera tylko obserwacje, poziomy i scenariusze ryzyka.
