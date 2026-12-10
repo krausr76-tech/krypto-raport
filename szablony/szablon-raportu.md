@@ -6,14 +6,14 @@
 
 ---
 
-## 1. Najważniejsze (krótko)
-- Cena i zmiana (24h / 7d) + kluczowe poziomy.
-- 1–2 najważniejsze fakty on-chain lub makro.
-- Pozycja względem kosztów posiadaczy (jeśli dostępne).
+## 1. Najważniejsze (krótko i prosto)
+- Ile kosztuje BTC/SOL i jak się zmieniło (24h i 7 dni).
+- 1–2 najważniejsze fakty (np. napływy do ETF, decyzja Fed, koszt posiadaczy).
+- Gdzie jest cena względem ważnych poziomów.
 
 ## 2. Pozycja w cyklu (on-chain)
-- Krótki opis na podstawie metryk (nie nagłówków).
-- Kluczowe metryki w tabeli (wartość + źródło; data tylko gdy >48 h lub istotna).
+- Proste zdania: co mówią dane on-chain (np. „większość monet jest w stracie”, „cena jest nad kosztem długoterminowych posiadaczy”).
+- Unikać żargonu bez wyjaśnienia.
 
 ## 3. Kluczowe metryki
 | Metryka | Wartość | Źródło | Uwagi |
@@ -21,32 +21,36 @@
 |         |        |        |       |
 
 ## 4. Poziomy techniczne
-- Wsparcia:
-- Opory:
-- Inne istotne poziomy (koszty posiadaczy, likwidacje itp.):
+- Wsparcia (poziomy, pod którymi cena może spaść niżej):
+- Opory (poziomy, które cena musi przebić, żeby iść wyżej):
+- Inne ważne poziomy (koszt posiadaczy, skupiska likwidacji):
 
 ## 5. Argumenty za wzrostem / spadkiem
 ### Za wzrostem
-- Fakty (bez zbędnych dat w tekście).
+- Proste fakty.
 
 ### Za spadkiem
-- Fakty.
+- Proste fakty.
 
 ## 6. Scenariusze ryzyka
 ### Scenariusz bazowy
+(co jest najbardziej prawdopodobne)
+
 ### Scenariusz wzrostowy
+(co musiałoby się stać, żeby cena poszła wyżej)
+
 ### Scenariusz spadkowy
-(w tym efekty drugiego rzędu i scenariusze sprzeczne z sentymentem)
+(co musiałoby się stać, żeby cena poszła niżej)
 
 ## 7. Źródła i braki danych
-- Użyte źródła:
-- Braki danych:
-- Dane starsze niż 48 h:
+- Skąd pochodzą dane:
+- Czego brakuje:
+- Które dane są starsze niż 48 godzin:
 
 ## 8. Wnioski (obserwacje)
-- 
+- 2–4 proste zdania podsumowujące.
 
 ---
 
 **To nie jest rekomendacja kupna ani sprzedaży.**  
-Raport zawiera obserwacje, poziomy i scenariusze ryzyka.
+Raport zawiera tylko obserwacje, poziomy i scenariusze ryzyka.
