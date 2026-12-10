@@ -6,51 +6,46 @@
 
 ---
 
-## 1. Najważniejsze (krótko i prosto)
-- Ile kosztuje BTC/SOL i jak się zmieniło (24h i 7 dni).
-- 1–2 najważniejsze fakty (np. napływy do ETF, decyzja Fed, koszt posiadaczy).
-- Gdzie jest cena względem ważnych poziomów.
+## 1. Najważniejsze
+- Ile kosztuje BTC i SOL oraz jak zmieniło się w ciągu doby i tygodnia.
+- 1–2 najważniejsze fakty (np. decyzja Fed, napływy do ETF, ważne poziomy).
+- Gdzie jest cena względem kosztów posiadaczy.
 
-## 2. Pozycja w cyklu (on-chain)
-- Proste zdania: co mówią dane on-chain (np. „większość monet jest w stracie”, „cena jest nad kosztem długoterminowych posiadaczy”).
-- Unikać żargonu bez wyjaśnienia.
+## 2. Co mówią dane on-chain
+- Proste zdania, bez żargonu.
+- Przykład: „Cena jest nad kosztem długoterminowych posiadaczy, ale pod średnią ceną zakupu wszystkich monet.”
 
-## 3. Kluczowe metryki
-| Metryka | Wartość | Źródło | Uwagi |
-|---------|--------|--------|-------|
-|         |        |        |       |
+## 3. Kluczowe liczby
+| Co | Wartość | Skąd |
+|----|--------|------|
+|    |        |      |
 
-## 4. Poziomy techniczne
-- Wsparcia (poziomy, pod którymi cena może spaść niżej):
-- Opory (poziomy, które cena musi przebić, żeby iść wyżej):
-- Inne ważne poziomy (koszt posiadaczy, skupiska likwidacji):
+## 4. Ważne poziomy
+- Poziomy, pod którymi cena może spaść niżej.
+- Poziomy, które cena musi przebić, żeby iść wyżej.
+- Koszty posiadaczy i inne ważne strefy.
 
-## 5. Argumenty za wzrostem / spadkiem
+## 5. Co może pchać cenę w górę / w dół
 ### Za wzrostem
 - Proste fakty.
 
 ### Za spadkiem
 - Proste fakty.
 
-## 6. Scenariusze ryzyka
-### Scenariusz bazowy
-(co jest najbardziej prawdopodobne)
+## 6. Scenariusze
+### Najbardziej prawdopodobny
+### Jeśli ma iść w górę
+### Jeśli ma iść w dół
 
-### Scenariusz wzrostowy
-(co musiałoby się stać, żeby cena poszła wyżej)
+## 7. Czego brakuje
+- Skąd pochodzą dane.
+- Czego nie udało się sprawdzić.
+- Które dane są starsze niż 48 godzin.
 
-### Scenariusz spadkowy
-(co musiałoby się stać, żeby cena poszła niżej)
-
-## 7. Źródła i braki danych
-- Skąd pochodzą dane:
-- Czego brakuje:
-- Które dane są starsze niż 48 godzin:
-
-## 8. Wnioski (obserwacje)
-- 2–4 proste zdania podsumowujące.
+## 8. Podsumowanie
+- 2–4 proste zdania.
 
 ---
 
 **To nie jest rekomendacja kupna ani sprzedaży.**  
-Raport zawiera tylko obserwacje, poziomy i scenariusze ryzyka.
+Raport zawiera tylko obserwacje i scenariusze.
