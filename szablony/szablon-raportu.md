@@ -6,32 +6,44 @@
 
 ---
 
-## 1. Pozycja w cyklu (on-chain)
+## 1. Najważniejsze (krótko)
+- Cena i zmiana (24h / 7d) + kluczowe poziomy.
+- 1–2 najważniejsze fakty on-chain lub makro.
+- Pozycja względem kosztów posiadaczy (jeśli dostępne).
+
+## 2. Pozycja w cyklu (on-chain)
 - Krótki opis na podstawie metryk (nie nagłówków).
-- Kluczowe metryki + data + źródło.
+- Kluczowe metryki w tabeli (wartość + źródło; data tylko gdy >48 h lub istotna).
 
-## 2. Kluczowe metryki
-| Metryka | Wartość | Data | Źródło | Uwagi |
-|---------|--------|------|--------|-------|
-|         |        |      |        |       |
+## 3. Kluczowe metryki
+| Metryka | Wartość | Źródło | Uwagi |
+|---------|--------|--------|-------|
+|         |        |        |       |
 
-## 3. Poziomy techniczne
+## 4. Poziomy techniczne
 - Wsparcia:
 - Opory:
-- Inne istotne poziomy:
+- Inne istotne poziomy (koszty posiadaczy, likwidacje itp.):
 
-## 4. Scenariusze ryzyka
+## 5. Argumenty za wzrostem / spadkiem
+### Za wzrostem
+- Fakty (bez zbędnych dat w tekście).
+
+### Za spadkiem
+- Fakty.
+
+## 6. Scenariusze ryzyka
 ### Scenariusz bazowy
 ### Scenariusz wzrostowy
 ### Scenariusz spadkowy
 (w tym efekty drugiego rzędu i scenariusze sprzeczne z sentymentem)
 
-## 5. Źródła i braki danych
+## 7. Źródła i braki danych
 - Użyte źródła:
 - Braki danych:
 - Dane starsze niż 48 h:
 
-## 6. Wnioski (obserwacje)
+## 8. Wnioski (obserwacje)
 - 
 
 ---
