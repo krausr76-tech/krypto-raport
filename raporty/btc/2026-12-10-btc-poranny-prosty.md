@@ -40,11 +40,29 @@ Wskaźnik wartości rynkowej do zrealizowanej (MVRV) jest lekko poniżej 1, a zy
 - Mocniejsze wsparcie: **47 400 $** (koszt długoterminowych posiadaczy).
 - Żeby iść wyżej, musi wrócić powyżej **50 400 $**, a mocniej powyżej **51 100–51 400 $** (wczorajszy szczyt i średni koszt wszystkich monet).
 
-**Solana**
-- Wsparcie: 60,2 $ i 58,9 $.
-- Opór: 62,4–63,3 $.
+## 5. SOL
 
-## 5. Dźwignia i przelewarowanie
+**Cena:**  
+około 60,7 $ (+1,0% w ciągu doby, -11,6% w tygodniu)
+
+**Ważne poziomy**  
+- Wsparcia: 60,2 $ i 58,9 $  
+- Opory: 62,4–63,3 $
+
+**ETF**  
+Wczoraj odpływ: -9,4 mln $ (SoSoValue, BSOL)
+
+**Dźwignia**  
+Ryzyko średnie, blisko poziomu dość wysokiego.  
+Na OKX liczba otwartych pozycji rosła przy lekko spadającej cenie, ale inne giełdy tego nie potwierdzają.  
+Na Bitget dużo kont gra na wzrost, ale wielkość pozycji jest bliżej pół na pół.  
+**Czy może znacząco wpłynąć na cenę?** Może wzmocnić ruchy, ale sygnały nie są spójne między giełdami.
+
+**Zmiany techniczne**  
+Bez zmian o istotnym wpływie na cenę.  
+(Od epoki 1110 działa kolejny krok obniżki opłaty za przechowywanie danych — SIMD-0437. Pojawił się też komunikat o SIMD-0500. Alpenglow został przełączony wcześniej.)
+
+## 6. Dźwignia i przelewarowanie (BTC)
 
 **Bitcoin**  
 Ryzyko z dźwigni: średnie.  
@@ -52,13 +70,7 @@ W nocy, gdy cena spadała z okolic 50 tys. $, liczba otwartych pozycji na OKX ma
 Tuż pod obecną ceną jest przybliżone skupisko pozycji na wzrost.  
 **Czy może znacząco wpłynąć na cenę?** Tak — przy danych o inflacji (dziś 14:30) nawet średnie ryzyko może wzmocnić ruch w dowolną stronę. Jeśli cena spadnie pod skupisko longów, może dojść do szybszych likwidacji.
 
-**Solana**  
-Ryzyko z dźwigni: średnie, blisko poziomu dość wysokiego.  
-Na OKX liczba otwartych pozycji rosła przy lekko spadającej cenie, ale inne giełdy tego nie potwierdzają.  
-Na Bitget dużo kont gra na wzrost, ale wielkość pozycji jest bliżej pół na pół.  
-**Czy może znacząco wpłynąć na cenę?** Może wzmocnić ruchy, ale sygnały nie są spójne między giełdami.
-
-## 6. Co może pchać cenę w górę / w dół
+## 7. Co może pchać cenę w górę / w dół
 
 **Za wzrostem**
 - Trzeci dzień z rzędu pieniądze wpływają do funduszy ETF na Bitcoin (+177 mln $ wczoraj).
@@ -73,7 +85,7 @@ Na Bitget dużo kont gra na wzrost, ale wielkość pozycji jest bliżej pół na
 - Górnicy przenieśli dużą ilość starych bitcoinów (5 185 BTC) — nie wiadomo, czy trafiły na giełdy.
 - Na Solanie spadła podaż USDC (około 208 mln $).
 
-## 7. Co mówią analitycy
+## 8. Co mówią analitycy
 
 - **Benjamin Cowen**: typowo akumuluje się Bitcoin, gdy cena jest pod średnią ceną zakupu wszystkich monet. Wskazuje na ruch boczny / proces dna.
 - **Rekt Capital**: odbicie po kapitulacji buduje sufit formacji dna. Około 49 tys. $ to opór, dopóki nie zostanie przebity. Też wskazuje na ruch boczny.
@@ -83,7 +95,7 @@ Na Bitget dużo kont gra na wzrost, ale wielkość pozycji jest bliżej pół na
 
 Ogólnie analitycy opisują proces dna i konsolidację, a nie szybki powrót wzrostów.
 
-## 8. Scenariusze
+## 9. Scenariusze
 
 **Najbardziej prawdopodobny**  
 Cena będzie się ruszać w bok z dużymi wahaniami (mniej więcej między 45 a 52 tys. $). Dziś dane o inflacji mogą mocno ruszyć rynek w dowolną stronę. On-chain i wypowiedzi analityków wspierają obraz konsolidacji / szukania dna.
@@ -97,14 +109,14 @@ Spadek poniżej 48 400 $, a mocniej poniżej 47 400 $ (koszt długoterminowych).
 **Scenariusz sprzeczny z nastrojami**  
 Przy bardzo niskim strachu i trzech dniach napływów do ETF łagodne dane o inflacji mogłyby przedłużyć odbicie. Jednak skupisko pozycji na wzrost leży tuż pod obecną ceną, więc odbicie może być kruche.
 
-## 9. Czego brakuje
+## 10. Czego brakuje
 
 - Niektóre giełdy (Binance, Bybit) są zablokowane — brak pełnego obrazu pozycji long/short.
 - Brak świeżych danych o premii na Coinbase.
 - Część danych on-chain jest z wczoraj.
 - Brak nowych wypowiedzi części analityków (Checkmate, Willy Woo, PlanB).
 
-## 10. Podsumowanie
+## 11. Podsumowanie
 
 Najbardziej prawdopodobny pozostaje ruch boczny z dużymi wahaniami w strefie około 45–52 tys. $.  
 Dane on-chain (cena nad kosztem długoterminowych, MVRV poniżej 1, niski procent monet w zysku) oraz wypowiedzi analityków (Cowen, Rekt Capital, Ali Martinez) opisują proces dna i konsolidację, a nie szybki powrót do wzrostów.  
