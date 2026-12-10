@@ -1,6 +1,6 @@
 # Metodologia — Krypto Raport (BTC / SOL)
 
-**Wersja:** 1.1  
+**Wersja:** 1.2  
 **Data:** 2026-12-10  
 **Status:** żywy dokument (aktualizowany przez bota)
 
@@ -17,11 +17,12 @@
 - **Konfrontacja sprzeczności**: aktywne zderzanie sprzecznych doniesień.
 - **Pozycja w cyklu**: oddzielać metryki on-chain od krótkoterminowego szumu.
 - **Efekty drugiego rzędu**: szukać scenariuszy sprzecznych z dominującym sentymentem.
-- **Czytelność**: unikać zbędnych dat (dzień/miesiąc) w narracji. Daty tylko przy metrykach lub gdy są istotne. Struktura sekcji > gęsty tekst.
+- **Czytelność**: unikać zbędnych dat w narracji. Daty tylko przy metrykach lub gdy są istotne. Struktura sekcji > gęsty tekst.
+- **Prosty język**: pisać zrozumiale, krótkimi zdaniami. Unikać żargonu bez wyjaśnienia. Jeśli trzeba użyć terminu (np. SOPR, MVRV), od razu wytłumaczyć co oznacza.
 
 ## 3. Wymagana struktura raportu
 Każdy raport powinien zawierać:
-1. Najważniejsze (krótko)
+1. Najważniejsze (krótko i prosto)
 2. Pozycja w cyklu (on-chain)
 3. Kluczowe metryki (tabela)
 4. Poziomy techniczne
