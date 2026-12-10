@@ -1,6 +1,6 @@
 # Metodologia — Krypto Raport (BTC / SOL)
 
-**Wersja:** 1.0  
+**Wersja:** 1.1  
 **Data:** 2026-12-10  
 **Status:** żywy dokument (aktualizowany przez bota)
 
@@ -17,16 +17,19 @@
 - **Konfrontacja sprzeczności**: aktywne zderzanie sprzecznych doniesień.
 - **Pozycja w cyklu**: oddzielać metryki on-chain od krótkoterminowego szumu.
 - **Efekty drugiego rzędu**: szukać scenariuszy sprzecznych z dominującym sentymentem.
+- **Czytelność**: unikać zbędnych dat (dzień/miesiąc) w narracji. Daty tylko przy metrykach lub gdy są istotne. Struktura sekcji > gęsty tekst.
 
 ## 3. Wymagana struktura raportu
 Każdy raport powinien zawierać:
-1. Data i zakres analizy
+1. Najważniejsze (krótko)
 2. Pozycja w cyklu (on-chain)
-3. Kluczowe metryki (z datą i źródłem)
-4. Poziomy techniczne / wsparcia / oporu
-5. Scenariusze ryzyka (bull / base / bear)
-6. Źródła i braki danych
-7. Jasna informacja: *to nie jest rekomendacja kupna ani sprzedaży*
+3. Kluczowe metryki (tabela)
+4. Poziomy techniczne
+5. Argumenty za wzrostem / spadkiem
+6. Scenariusze ryzyka
+7. Źródła i braki danych
+8. Wnioski (obserwacje)
+9. Jasna informacja: *to nie jest rekomendacja kupna ani sprzedaży*
 
 ## 4. Proces doskonalenia
 - Po każdym raporcie bot zapisuje krótką notatkę w `logi/` (co się sprawdziło, czego brakowało).
