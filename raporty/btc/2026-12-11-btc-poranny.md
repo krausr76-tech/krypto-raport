@@ -22,7 +22,7 @@ Cena jest pod kosztem długoterminowych posiadaczy i wyraźnie pod średnim kosz
 
 Wskaźnik wartości rynkowej do zrealizowanej (MVRV — porównanie ceny rynkowej ze średnią ceną, po której monety ostatnio zmieniły właściciela) wynosi 0,91 (Explore21, 10.12), czyli poniżej 1. Jego odmiana Z: −0,14 (Explore21) i −0,147 (BlockHorizon), dane z 10.12.  
 Zysk netto niezrealizowany (NUPL) jest lekko ujemny: −0,094 (BlockHorizon, 10.12).  
-W zysku jest około 42% monet (Explore21, 10.12). To mniej niż około 45% we wczorajszym raporcie, ale więcej niż dołek z 5.12 (około 38,5%).  
+W zysku jest około 42% monet według Explore21 (42,04%, 10.12) i około 45% według BlockHorizon (44,58%, 10.12). To podobny poziom co około 45% we wczorajszym raporcie i więcej niż dołek z 5.12 (około 38,5%).  
 
 **Obserwacja:** to obraz procesu dna, a nie nowego wzrostu. Zejście pod koszt długoterminowych posiadaczy oznacza, że także ta grupa jest średnio pod kreską.
 
@@ -134,7 +134,7 @@ Pełne dane i szczegółowe liczby dźwigni są zapisane lokalnie i można o nie
 
 ## 11. Podsumowanie
 
-Bitcoin jest około 46,8 tys. $, czyli niżej niż wczoraj rano. Wczoraj w dzień i dziś w nocy cena zeszła pod 47,5 tys. $, czyli pod średnią cenę zakupu długoterminowych posiadaczy. Jest też około 8,7% pod średnią ceną zakupu wszystkich monet. W zysku jest około 42% monet. To nadal proces szukania dna, ale słabszy niż wczoraj, bo przebita została linia długoterminowych posiadaczy.
+Bitcoin jest około 46,8 tys. $, czyli niżej niż wczoraj rano. Wczoraj w dzień i dziś w nocy cena zeszła pod 47,5 tys. $, czyli pod średnią cenę zakupu długoterminowych posiadaczy. Jest też około 8,7% pod średnią ceną zakupu wszystkich monet. W zysku jest około 42% monet według Explore21 i około 45% według BlockHorizon (obie z 10.12). To nadal proces szukania dna, ale słabszy niż wczoraj, bo przebita została linia długoterminowych posiadaczy.
 
 CPI za listopad był zgodny z oczekiwaniami, a cena i tak spadała. Spadek zaczął się jeszcze przed publikacją. Jednocześnie skończyły się trzy dni napływów do ETF na BTC: sesja 10.12 to odpływ około 41 mln $ (wstępne). Likwidacje w 24h to głównie pozycje na wzrost.
 
