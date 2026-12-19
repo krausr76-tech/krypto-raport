@@ -129,18 +129,19 @@
 - **SOL:** brak transferów powyżej 20 mln $.
 - **Obserwacja:** część transferów Coinbase Institutional to pary podobnej wielkości w tej samej minucie — wygląda to na przesunięcia wewnętrzne, nie decyzje rynkowe.
 
-**Kalendarz makro — najbliższe 7 dni** *(Makro & ETF, 19.12, 11:56 CET)*
-- 21.12 (pon.): Chiny — decyzja o stopach procentowych (LPR)
-- 22.12 (wt.), 08:00 CET: Wielka Brytania — PKB za III kw. (ostateczny)
-- 22.12 (wt.), 16:00 CET: USA — nastroje konsumentów (Conference Board)
-- 22.12 (wt.): notatki z posiedzeń banków centralnych Australii (RBA) i Szwecji (Riksbank)
-- 23.12 (śr.), 00:50 CET: notatka z posiedzenia Banku Japonii (październik)
-- **23.12 (śr.), 14:30 CET: USA — inflacja PCE i bazowa PCE (listopad), dochody i wydatki, PKB za III kw. (ostateczny), zamówienia na dobra trwałe** — najważniejsze dane tygodnia
-- 23.12 (śr.), 16:00 CET: USA — sprzedaż nowych domów
-- 23.12 (śr.): notatka Banku Kanady; Kanada — PKB
-- 24.12 (czw.), 14:30 CET: USA — wnioski o zasiłek dla bezrobotnych (wg ALFRED Fed, Investrade, Newsquawk; helious.io podaje 23.12)
-- 24.12 (czw.): Japonia — inflacja w Tokio, bezrobocie, wystąpienie szefa Banku Japonii; Wigilia — krótsza sesja w USA (do 19:00 CET), giełdy w Niemczech, Szwajcarii i Włoszech zamknięte
-- 25.12 (pt.): Boże Narodzenie — giełdy w USA, Wielkiej Brytanii i Europie zamknięte (brak sesji ETF)
+**Kalendarz makro — najbliższe 7 dni** *(Makro & ETF, 19.12, 11:56 CET)*  
+*To tylko ocena potencjalnego ryzyka, a nie pewność, jak zareaguje rynek.*
+- **23.12 (śr.), 14:30 CET: USA — inflacja PCE i bazowa PCE (XI), dochody i wydatki, ostateczny PKB za III kw., zamówienia na dobra trwałe** — **wpływ wysoki**. To ulubiona miara inflacji banku centralnego USA, a wyższy od oczekiwań odczyt może zwiększyć ryzyko spadku cen ryzykownych aktywów, w tym krypto.
+- **24.12 (czw.): Japonia — inflacja w Tokio, bezrobocie i wystąpienie szefa Banku Japonii Uedy; Wigilia — krótsza sesja w USA (do 19:00 CET), giełdy w Niemczech, Szwajcarii i Włoszech zamknięte** — **wpływ średni**. Ostrzejszy ton szefa Banku Japonii przy niskiej przedświątecznej płynności może wywołać nerwowe ruchy na rynkach, także w krypto.
+- **25.12 (pt.): Boże Narodzenie — giełdy w USA, Wielkiej Brytanii i Europie zamknięte (brak sesji ETF w USA)** — **wpływ średni**. Bez dużego kapitału instytucji nawet mniejsze zlecenia mogą wywołać gwałtowniejsze wahania.
+- **22.12 (wt.), 16:00 CET: USA — nastroje konsumentów (Conference Board)** — **wpływ średni**. Słabszy odczyt może podsycić obawy o gospodarkę USA i schłodzić nastroje na rynkach ryzykownych.
+- **24.12 (czw.), 14:30 CET: USA — tygodniowe wnioski o zasiłek dla bezrobotnych** *(ALFRED Fed, Investrade, Newsquawk: 24.12; helious.io: 23.12)* — **wpływ średni**. Wyraźne zaskoczenie z rynku pracy może szybko zmienić oczekiwania co do stóp procentowych i zwiększyć wahania.
+- **21.12 (pon.): Chiny — decyzja o stopach procentowych (LPR)** — **wpływ niski**. Decyzja jest zwykle zgodna z oczekiwaniami, a większe znaczenie miałaby tylko niespodziewana zmiana.
+- **22.12 (wt.), 08:00 CET: Wielka Brytania — ostateczny PKB za III kw.** — **wpływ niski**. To ostateczny odczyt spoza USA, który bez dużej korekty rzadko rusza cenami krypto.
+- **22.12 (wt.): notatki z posiedzeń banków centralnych Australii (RBA) i Szwecji (Riksbank)** — **wpływ niski**. To rynki lokalne, z małym wpływem na globalne nastroje wobec BTC i SOL.
+- **23.12 (śr.), 00:50 CET: notatka z październikowego posiedzenia Banku Japonii** — **wpływ niski**. Dotyczy starszego posiedzenia, więc ryzyko niespodzianki jest małe, chyba że pojawią się sygnały dalszych podwyżek stóp.
+- **23.12 (śr.), 16:00 CET: USA — sprzedaż nowych domów (XI)** — **wpływ niski**. Te dane wyjdą tuż po ważniejszej inflacji PCE i zwykle schodzą na drugi plan.
+- **23.12 (śr.): notatka Banku Kanady i PKB Kanady** — **wpływ niski**. To dane lokalne spoza USA, które zwykle nie zmieniają nastawienia do krypto.
 
 ## 9. Scenariusze
 - **Najbardziej prawdopodobny:** spokojny weekend i sprawdzanie odzyskanych poziomów. BTC w przedziale **45,7–48,0 tys. $** (test 46,6 tys. $ od góry), SOL **57,5–62,5 $**. Bez gwałtownej fali likwidacji.
