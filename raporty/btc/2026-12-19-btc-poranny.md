@@ -81,13 +81,11 @@
 **Zmiany techniczne:** bez zmian (epoka 1118).
 
 ## 6. Dźwignia (handel na kredyt) — BTC
-*(Dźwignia & Likwidacje 07:47 CET; ByKaranteli 07:40 CET; Coinalyze)*
-- **Fakt:** otwarte pozycje na kredyt: **18,03 mld $** (1,91% wartości BTC). Coinalyze: 18,3 mld $, +5,4% w dobę — w nocy otwierano nowe pozycje, ale bez przegrzania.
-- **Fakt (szacunek modelu, nie prawdziwe zlecenia):**
-  - Blisko ceny (±3%): **553,4 mln $** pozycji na spadek nad ceną vs **261,4 mln $** na wzrost pod ceną — ponad 2 razy więcej nad ceną.
-  - Największe skupisko pozycji na wzrost w zasięgu 7%: **359,4 mln $** przy ~44,9–45,4 tys. $.
-  - Do −10% łącznie **2,31 mld $** pozycji na wzrost (7,9% dziennego obrotu; próg ostrzeżenia to 8%).
-- **Ocena:** ryzyko średnie, ale **bez gwałtownego spadku ≥10%**. Możliwe szarpnięcia w górę i zwykła korekta o 2–5%.
+**W pobliżu ceny więcej osób obstawia spadek niż wzrost — ponad dwa razy więcej.** *(Dane: ByKaranteli, 19.12, 07:40 CET. To szacunek modelu mapy likwidacji, a nie prawdziwe zlecenia.)*
+- **Kto przeważa blisko ceny (±3%):** pozycje na spadek (shorty) to **553,4 mln $**, a pozycje na wzrost (longi) **261,4 mln $**.
+- **Łączna dźwignia (OI — wartość otwartych kontraktów na 8 giełdach):** **18,03 mld $**, czyli 1,91% wartości całego BTC (Coinalyze: 18,3 mld $, +5,4% w 24h). To umiarkowany poziom.
+- **Ryzyko większego spadku:** najbliższe skupisko longów to **359,4 mln $** przy ~44,9–45,4 tys. $. Do −10% łącznie jest **2,31 mld $** longów. To 7,9% dziennego obrotu, czyli mniej niż próg ostrzegawczy 8%.
+- **Czy może znacząco wpłynąć na cenę?** **Nie.** Nie ma warunków do szybkiej lawiny spadków o 10% lub więcej. Możliwe są najwyżej lokalne ruchy o 2–5%.
 
 ## 7. Co może pchać cenę w górę / w dół
 **W górę**
