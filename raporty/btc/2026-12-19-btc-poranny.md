@@ -149,7 +149,9 @@
 - **Jeśli w dół:** szybki powrót BTC pod **46,6 tys. $** i **45,7 tys. $** oznaczałby fałszywe wybicie i zejście do **44,9–45,4 tys. $**, potem ryzyko testu **43,8 tys. $**. SOL: pod **57,7 $** → **56,8 $** → **54,0–54,6 $**.
 - **Scenariusz przeciwny do nastrojów (i co może z niego wyniknąć):** po mocnym odbiciu (+5% BTC, +8% SOL) wielu może uznać, że dołek już był, i otwierać nowe pozycje na wzrost na kredyt (na SOL +12% w dobę). W słabym, weekendowym handlu to może być pułapka. **Skutek dalszy:** bez nowego kapitału (stablecoiny na Solanie −2,5% w tydzień, ETF BTC tylko +12,55 mln $ po −902 mln $ w tygodniu) powrót pod 46,6 tys. $ / 57,7 $ mógłby wymusić zamykanie tych pozycji i szybki spadek o 3–5% (do ok. 45 tys. $ / 56–57 $) jeszcze przed poniedziałkiem. **Drugi skutek (makro i święta):** wysoka inflacja PCE 23.12 plus mało handlu 24–25.12 mogą wzmocnić każdy ruch. Poziom **46,3–46,6 tys. $**, który obserwują i optymiści, i pesymiści, może wtedy wywołać gwałtowny zwrot nastrojów w dowolną stronę.
 
-## 10. Czego brakuje
+<details>
+<summary>10. Czego brakuje (kliknij, aby rozwinąć)</summary>
+
 - **Źródła (19.12):**
   - Coinbase (ceny, 08:10 CET)
   - On-chain Monitor (07:35 CET; Explore21, BlockHorizon — dane z 18.12)
@@ -164,6 +166,8 @@
   - Makro: różne daty wniosków o zasiłek w USA (24.12 vs 23.12 wg helious.io).
   - Willy Woo i PlanB bez nowych wpisów.
 - **Dane starsze niż 48 h:** ⚠️ **Benjamin Cowen — wpis z 17.12.2026, 05:06 CET.** Dane on-chain i staking SOL są z 18.12.
+
+</details>
 
 ## 11. Podsumowanie
 Po spadku do 43,77 tys. $ BTC mocno odbił i rano kosztował **47 026 $** (+5,0%) — tuż nad średnią ceną zakupu długoterminowych posiadaczy (**46 636 $**), która ostatnio blokowała wzrosty. SOL był jeszcze mocniejszy: **60,06 $** (+7,9%), bez przegrzania i przy sprawnej sieci.
