@@ -4,7 +4,7 @@
 **Zakres czasowy danych:** 19–20 grudnia 2026, ceny z otwarcia świecy 08:00 CET, dane on-chain (z sieci Bitcoina) z zamknięcia 19.12, dźwignia z 07:36 CET  
 **Autor:** Bot Krypto Raport  
 
-> ⚠️ **Raport niepełny (stan na ok. 08:20 CET):** do czasu złożenia raportu nie dotarły dzisiejsze sekcje od **Analitycy & Narracje** (wypowiedzi analityków + Whale Alert) oraz **Makro & ETF** (przepływy ETF BTC, kalendarz makro). Tam, gdzie to możliwe, podaję ostatnie znane dane z raportu z 19.12 (wyraźnie oznaczone jako starsze). Szczegóły w sekcji 10.
+> ✅ **Raport kompletny (aktualizacja ok. 08:35 CET):** dotarły już wszystkie 5 dzisiejszych sekcji specjalistów — w tym **Analitycy & Narracje** (07:47 CET) i **Makro & ETF** (08:32 CET). Szczegóły w sekcji 10.
 
 ---
 
@@ -13,7 +13,7 @@
 - **Fakt — spokojna noc:** po wczorajszym mocnym odbiciu ceny lekko się cofnęły i stoją w miejscu. Dźwignia (pozycje na kredyt) nieco spadła: OI BTC **−1,8%**, OI SOL **−2,8%** (OI = suma otwartych pozycji z dźwignią).
 - **Fakt — BTC a koszty posiadaczy:** cena BTC jest **tuż pod** średnią ceną zakupu długoterminowych posiadaczy (**46 635 $**; wczoraj była nad nią), **poniżej** średniej ceny zakupu wszystkich monet (**49 758 $**) i **dużo poniżej** średniej ceny zakupu krótkoterminowych (**ok. 57 786 $**).
 - **Fakt — ryzyko likwidacji:** nie widać ryzyka gwałtownego spadku o 10% i więcej wywołanego przymusowym zamykaniem pozycji — ani na BTC, ani na SOL. Sieć Solana działa normalnie.
-- **BRAK DANYCH:** dziś brak aktualnych danych o wypowiedziach analityków, dużych transferach (Whale Alert) i przepływach ETF BTC.
+- **Fakt — ETF i wieloryby:** ETF BTC w piątek 18.12 lekki napływ **+12,55 mln $**, ale za cały tydzień 14–18.12 silny odpływ **−902,33 mln $** (finalne, SoSoValue; Farside zgodny). ETF SOL: 0,0 mln $ w piątek, +0,46 mln $ w tygodniu. Brak dużych transferów wielorybów na/z giełd w ostatnich 24h (Whale Alert). Analitycy podzieleni.
 
 ## 2. Co mówią dane on-chain
 *(On-chain Monitor, dane za 19.12, odczyt 20.12 07:33 CET; zamknięcie 19.12 ok. 47 044 $ — dane nie widzą jeszcze dzisiejszego cofnięcia do ok. 46,5 tys. $)*
@@ -35,11 +35,11 @@
 | Koszt długoterminowych (LTH) | 46 635 $ | On-chain Monitor (BlockHorizon), dane z 19.12 |
 | Średni koszt wszystkich (Realized Price) | 49 758 $ | On-chain Monitor (Explore21 / BlockHorizon), dane z 19.12 |
 | Koszt krótkoterminowych (STH) | 57 781–57 786 $ | On-chain Monitor (BlockHorizon / Explore21), dane z 19.12 |
-| Napływ / odpływ ETF BTC | **BRAK DANYCH na dziś.** Ostatnia znana sesja pt. 18.12: +12,55 mln $ (wstępne wg raportu z 19.12, 11:56 CET; starsze niż 24 h). W weekend brak sesji ETF | Makro & ETF (dane z poprzedniego raportu) |
-| ETF SOL | 0,0 mln $ w sesji pt. 18.12 (Farside; SoSoValue niedostępne) | SOL Monitor |
+| Napływ / odpływ ETF BTC | Pt. 18.12: **+12,55 mln $**; tydzień 14–18.12: **−902,33 mln $** (finalne, SoSoValue API; Farside: +12,6 / −902,4 mln $, zgodne). W weekend brak sesji | Makro & ETF, 20.12 08:32 CET |
+| ETF SOL | Pt. 18.12: **0,0 mln $**; tydzień 14–18.12: **+0,46 mln $** (finalne, SoSoValue API; Farside zgodny) | Makro & ETF, 20.12 08:32 CET |
 | OI i paliwo ±3% BTC | OI 17,71 mld $ (OI/MC 1,89%, −1,8%); paliwo: long pod ceną 531 mln $ / short nad ceną 472 mln $ | Dźwignia & Likwidacje (8 giełd / ByKaranteli), 20.12 07:36 CET |
 | OI i paliwo ±3% SOL | OI 1,83 mld $ (OI/MC 5,15%, −2,8%); paliwo: long 49,5 mln $ / short 42,0 mln $ | Dźwignia & Likwidacje, 20.12 07:36 CET |
-| Duże transfery na/z giełd 24h | **BRAK DANYCH na dziś** (Analitycy & Narracje nie dostarczył) | — |
+| Duże transfery na/z giełd 24h | Brak transferów powyżej progu (>1 000 BTC lub >20 mln $ SOL na/z giełd CEX) | Analitycy & Narracje (Whale Alert), 20.12 07:47 CET |
 
 ## 4. Ważne poziomy
 **Bitcoin** *(Coinbase BTC-USD, świece dzienne i godzinowe + koszty posiadaczy; skupiska likwidacji to szacunek modelu)*
@@ -64,13 +64,13 @@
 - **Opory:** 59,8 $ (średnia z 20 dni, SMA20), 60,3–60,7 $ (szczyty 19–20.12), 62,4–63,3 $ (szczyty 6–10.12), 69,8–71,5 $ (szczyty 3–4.12; SMA50 ok. 71,1 $).
 
 **ETF**  
-Sesja USA pt. 18.12.2026: przepływy netto **0,0 mln $** (finalne wg Farside); ostatni napływ 14.12 (+0,5 mln $); łącznie od startu +1 384 mln $. SoSoValue niedostępne (brak klucza API u SOL Monitora). W weekend brak sesji.
+Sesja USA pt. 18.12.2026: przepływy netto **0,0 mln $**; tydzień 14–18.12: **+0,46 mln $** (finalne, SoSoValue API; Farside: 0,0 / +0,5 mln $, zgodne — Makro & ETF, 08:32 CET). Łącznie od startu +1 384 mln $ (Farside). W weekend brak sesji.
 
 **Stablecoiny i sieć**  
 - Podaż stablecoinów na Solanie: **12,87 mld $**, zmiana ok. **0,0% w 24h** i **−2,9% w 7 dni** (DefiLlama; 13.12: 13,25 mld $). Mniej stablecoinów = mniej „świeżego paliwa” do kupowania.  
 - Status sieci Solana (status.solana.com, 20.12 rano): **„All Systems Operational”** — bez incydentów i planowanych prac.  
 - TVL (wartość zablokowana w protokołach): 8,03 mld $ na 19.12 (AlphaGrowth; wczoraj 8,13 mld $). Staking: 414,5 mln SOL na 19.12 (Solscan), stabilnie.  
-- Duże transfery SOL (Whale Alert): **BRAK DANYCH na dziś**.
+- Duże transfery SOL (Whale Alert): **brak transferów SOL >20 mln $ na/z giełd w ostatnich 24h** (Analitycy & Narracje, 20.12 07:47 CET).
 
 **Dźwignia**  
 Więcej pozycji w pobliżu ceny stawia na **wzrost (longi)**, ale przewaga jest mała: **long pod ceną 49,5 mln $ vs short nad ceną 42,0 mln $** (szacunek modelu ByKaranteli, promień 3%). OI 8 giełd: 1,83 mld $ (−2,8%), funding (opłata między longami a shortami) standardowy, ok. +0,01%/8h. Likwidacje 24h: ok. 3,5 mln $ (głównie longi). Największe pasmo longów to 36 mln $ (1,8–2,8% pod ceną); paliwo longów do −10% to 125 mln $ (6,9% dobowego obrotu).  
@@ -91,27 +91,37 @@ Bez zmian (epoka 1119, sieć działa normalnie).
 **Za wzrostem**
 - **Fakt:** MVRV 0,9455 i podaż w zysku ok. 50% rosną względem wczoraj (On-chain Monitor, 19.12).
 - **Fakt:** dźwignia spada (OI BTC −1,8%, SOL −2,8%) i brak ryzyka kaskady ≥10% — rynek jest mniej „napięty”.
-- **Obserwacja:** wczorajsze odbicie z 43,8 tys. $ obroniło się na razie powyżej 46,1 tys. $; wspólny poziom obserwowany przez analityków to ok. 46,3 tys. $ (dane z 19.12).
+- **Obserwacja:** wczorajsze odbicie z 43,8 tys. $ obroniło się na razie powyżej 46,1 tys. $; wspólny poziom obserwowany przez analityków to ok. 46,3 tys. $.
+- **Obserwacja:** Michaël van de Poppe i Ali Martinez widzą oznaki końca korekty i fazy akumulacji (gromadzenia monet), a wieloryby nie przesyłały dużych kwot na giełdy (brak sygnału masowej sprzedaży). ETF BTC w piątek wróciły do lekkiego napływu (+12,55 mln $).
 
 **Za spadkiem**
 - **Fakt:** cena BTC jest pod średnim kosztem LTH (46 635 $), pod kosztem wszystkich (49 758 $) i STH (ok. 57 786 $) — nad głową dużo „podaży do wyjścia na zero”.
-- **Fakt:** stablecoiny na Solanie −2,9% w tydzień; ETF SOL 0,0 mln $; ETF BTC w ostatnim tygodniu sesji −902 mln $ (dane z 19.12, starsze niż 24 h).
+- **Fakt:** stablecoiny na Solanie −2,9% w tydzień; ETF BTC za tydzień 14–18.12 **−902,33 mln $** (duży odpływ mimo piątkowego +12,55 mln $); ETF SOL praktycznie bez ruchu (+0,46 mln $ w tygodniu).
+- **Obserwacja:** Rekt Capital nadal ostrzega przed możliwym zejściem BTC pod ok. 46 300 $ na przełomie roku (wpis z 17.12, starszy niż 48 h).
 - **Obserwacja:** w weekend i przed świętami płynność jest mała, więc ruchy bywają gwałtowniejsze.
 
-**Kalendarz makro (najbliższe 7 dni)** *(Makro & ETF, stan z 19.12, 11:56 CET — **dzisiejszej aktualizacji nie otrzymano**, daty nadal aktualne)*  
+**Kalendarz makro (najbliższe 7 dni: 21–25.12.2026)** *(Makro & ETF, 20.12, 08:32 CET)*  
 *Ocena wpływu ma charakter wyłącznie informacyjny i nie jest poradą inwestycyjną.*
-- **21.12 (pon.): Chiny — decyzja o stopach (LPR)** — **wpływ niski**. Zwykle zgodna z oczekiwaniami; znaczenie ma tylko niespodzianka.
-- **22.12 (wt.), 08:00 CET: Wielka Brytania — ostateczny PKB za III kw.** — **wpływ niski**. To odczyt spoza USA, który rzadko rusza cenami krypto.
-- **22.12 (wt.), 16:00 CET: USA — nastroje konsumentów (Conference Board)** — **wpływ średni**. Słabszy odczyt może schłodzić nastroje na rynkach ryzykownych.
-- **23.12 (śr.), 14:30 CET: USA — inflacja PCE, dochody i wydatki, ostateczny PKB za III kw., zamówienia na dobra trwałe** — **wpływ wysoki**. Wyższy od oczekiwań odczyt inflacji może zwiększyć ryzyko spadku cen ryzykownych aktywów, w tym krypto.
-- **23.12 (śr.), 16:00 CET: USA — sprzedaż nowych domów** — **wpływ niski**. Wychodzi tuż po PCE i zwykle schodzi na drugi plan.
-- **24.12 (czw.): Japonia — inflacja w Tokio, wystąpienie szefa Banku Japonii; Wigilia — krótsza sesja w USA, wiele giełd w Europie zamkniętych; 14:30 CET USA — wnioski o zasiłek** — **wpływ średni**. Przy niskiej płynności nawet drobna niespodzianka może wywołać nerwowy ruch.
-- **25.12 (pt.): Boże Narodzenie — giełdy w USA i Europie zamknięte (brak sesji ETF)** — **wpływ średni**. Mały udział dużych graczy może wzmacniać każdy ruch.
+- **21.12 (pon.), ok. 02:00 CET: Chiny — stopy procentowe LPR** — **wpływ niski**. Zwykle bez niespodzianek; liczyłaby się tylko nieoczekiwana zmiana.
+- **22.12 (wt.), 16:00 CET: USA — nastroje konsumentów (Conference Board)** — **wpływ średni**. Słaby odczyt może schłodzić apetyt na ryzykowne aktywa.
+- **22.12 (wt.), 19:00 CET: USA — aukcja 20-letnich obligacji (13 mld $)** — **wpływ niski**. Słaby popyt podniósłby rentowności (oprocentowanie obligacji), co lekko szkodzi krypto.
+- **23.12 (śr.), 14:30 CET: USA — inflacja PCE i bazowa PCE, dochody i wydatki (listopad), PKB za III kw. (trzeci odczyt), zamówienia na dobra trwałe** — **wpływ wysoki**. Najważniejsze dane tygodnia: inflacja wyższa od oczekiwań może oddalić obniżki stóp i zwiększyć ryzyko spadku krypto.
+- **23.12 (śr.), 16:00 CET: USA — sprzedaż nowych domów (listopad)** — **wpływ niski**. Wychodzi tuż po PCE i zwykle schodzi na drugi plan.
+- **24.12 (czw.), 14:30 CET: USA — wnioski o zasiłek dla bezrobotnych** — **wpływ niski**. Ważne tylko przy dużej niespodziance; część źródeł podaje środę 23.12, 14:30 CET.
+- **24.12 (czw.): Wigilia — skrócona sesja w USA (koniec 19:00 CET)** — **wpływ średni**. Niska płynność (mało chętnych do handlu) może wzmacniać nawet małe ruchy.
+- **25.12 (pt.), 00:30 CET: Japonia — inflacja w Tokio (grudzień)** — **wpływ niski**. Istotna tylko, gdyby zmieniła oczekiwania co do stóp w Japonii.
+- **25.12 (pt.): Boże Narodzenie — giełdy w USA zamknięte (brak sesji ETF)** — **wpływ średni**. Bez napływów ETF i z małą płynnością ruchy bywają gwałtowniejsze.
 
 ## 8. Co mówią analitycy
-- **BRAK DANYCH:** Analitycy & Narracje nie dostarczył dziś sekcji (wypowiedzi z X i Whale Alert).
-- *Ostatni znany obraz (stan z 19.12, 11:56 CET, starszy niż ok. 20 h; Cowen — wpis z 17.12, **dane starsze niż 48 h**):* 2 × wzrost (van de Poppe, Ali Martinez — formacja z granicą przy 46 300 $, cel 50 tys. $), 2 × spadek (Cowen, Rekt Capital — możliwy spadek poniżej ~46 300 $ na przełomie roku), 3 × brak tezy (Checkmate, Willy Woo, PlanB). Wspólny poziom: **ok. 46 300 $**.
-- **Wniosek:** nie wiem, czy analitycy zmienili zdanie po nocnym cofnięciu — dane trzeba uzupełnić. Poziom ok. 46,3 tys. $ jest akurat tym, wokół którego dziś jest cena.
+*(Analitycy & Narracje, dane z X z ok. 07:47 CET 20.12)*
+- **Benjamin Cowen** (19.12): opublikował tylko [nagranie z konferencji ITC](https://x.com/benjamincowen/status/2134295871420518856) i odpowiedzi w dyskusjach. – Kierunek: **brak tezy**
+- **Michaël van de Poppe** (19.12): w [wpisie o dominacji altcoinów](https://x.com/CryptoMichNL/status/2134332938070130947) pisze, że udział mniejszych altcoinów w rynku (others dominance) pierwszy raz od kwietnia 2024 wchodzi w trend wzrostowy; uważa, że korekta dobiega końca. – Kierunek: **wzrost**
+- **Rekt Capital** (17.12, 18:54 CET — ⚠️ **dane starsze niż 48 h**): w [analizie cyklu](https://x.com/rektcapital/status/2133621749958979878) przypomina, że bessa trwa ponad 420 dni (−68%), a BTC może zejść poniżej ok. 46 300 $ na przełomie 2026/2027; kluczowe jest zamknięcie roku powyżej tego poziomu. – Kierunek: **spadek**
+- **Ali Martinez** (19.12, 21:37 CET): w [analizie on-chain](https://x.com/alicharts/status/2134387665021923714) ocenia, że wskaźniki pokazują formowanie się dołka i wejście w fazę akumulacji. – Kierunek: **wzrost**
+- **Checkmate** (19–20.12): tylko odpowiedzi w dyskusjach, m.in. [o braku reguły zamrażania monet w Bitcoinie](https://x.com/_Checkmatey_/status/2134419365978427643). – Kierunek: **brak tezy**
+- **Willy Woo** i **PlanB**: brak wpisów w ostatnich 72 h. – Kierunek: **brak tezy**
+- **Whale Alert (24h):** brak transferów powyżej progu (>1 000 BTC lub >20 mln $ SOL na/z giełd); widoczne tylko ruchy między nieznanymi portfelami oraz transfery USDC i HYPE.
+- **Wniosek:** analitycy są podzieleni — 2 × wzrost (van de Poppe, Martinez), 1 × spadek (Rekt Capital), 4 × brak tezy. Wspólnym punktem odniesienia pozostaje ok. **46 300 $**, czyli poziom, wokół którego dziś stoi cena.
 
 ## 9. Scenariusze
 **Najbardziej prawdopodobny**  
@@ -134,11 +144,11 @@ Dominujący nastrój po odbiciu to ostrożny optymizm („dołek już był”, a
   - On-chain Monitor (20.12, 07:33 CET; Explore21, BlockHorizon — dane z 19.12)
   - Dźwignia & Likwidacje (20.12, 07:36 CET; 8 giełd, ByKaranteli, Coinalyze, CoinGecko)
   - SOL Monitor (20.12, ok. 07:40 CET; Coinbase, CoinGecko, Farside, DefiLlama, status.solana.com, AlphaGrowth, Solscan)
-- **Specjaliści, którzy NIE dostarczyli dzisiejszych danych (do ok. 08:20 CET):**
-  - **Analitycy & Narracje** — brak wypowiedzi analityków z X i Whale Alert (duże transfery BTC/SOL).
-  - **Makro & ETF** — brak przepływów ETF BTC (sesja 18.12 jako ostatnia znana, z raportu z 19.12) i brak dzisiejszej aktualizacji kalendarza makro (użyto stanu z 19.12, 11:56 CET).
-- **Inne luki:** brak SoSoValue dla ETF SOL (klucz API niedostępny u SOL Monitora, użyto Farside); CryptoQuant niepodłączony (NUPL, SOPR i LTH tylko z BlockHorizon); SOL Monitor nie sprawdził ByKaranteli; różnica podaży w zysku Explore21 vs BlockHorizon (49,52% vs 50,09%).
-- **Dane starsze niż 48 h:** ⚠️ wpis Benjamina Cowena z 17.12 (w ostatnim znanym obrazie analityków z 19.12).
+  - Analitycy & Narracje (20.12, 07:47 CET; X, Whale Alert)
+  - Makro & ETF (20.12, 08:32 CET; SoSoValue API, Farside, kalendarze makro)
+- **Komplet:** wszystkie 5 sekcji specjalistów z 20.12.2026 dotarło (dwie ostatnie po pierwszym zapisie raportu, uzupełnione ok. 08:35 CET).
+- **Inne luki:** CryptoQuant niepodłączony (NUPL, SOPR i LTH tylko z BlockHorizon); SOL Monitor nie sprawdził ByKaranteli; różnica podaży w zysku Explore21 vs BlockHorizon (49,52% vs 50,09%). Rozbieżność daty wniosków o zasiłek w USA (24.12 wg Departamentu Pracy, 23.12 wg helious.io).
+- **Dane starsze niż 48 h:** ⚠️ wpis Rekt Capital z 17.12, 18:54 CET.
 - Pełne dane wejściowe są zapisane lokalnie — można o nie poprosić w czacie.
 
 </details>
@@ -146,9 +156,9 @@ Dominujący nastrój po odbiciu to ostrożny optymizm („dołek już był”, a
 ## 11. Podsumowanie
 BTC kosztuje rano **46 501 $** (−1,1% w dobę), a SOL **59,48 $** (−1,0%). Po wczorajszym mocnym odbiciu z 43,8 tys. $ ceny lekko się cofnęły i BTC wrócił tuż pod średni koszt zakupu długoterminowych posiadaczy (**46 635 $**). Dane on-chain nadal pokazują dolną, bessową fazę cyklu, choć MVRV (0,9455), NUPL (−0,058) i SOPR (0,991) są nieco lepsze niż wczoraj.
 
-**Za spokojem:** nie widać ryzyka gwałtownego spadku o 10% i więcej, dźwignia maleje, sieć Solana działa bez incydentów, a w weekend nie ma sesji ETF ani ważnych danych makro. **Przeciw spokojowi (dla hodlera warte obserwacji):** cena jest pod kosztem LTH, stablecoiny na Solanie ubywają, ETF SOL stoi na zerze, a dziś brakuje danych o analitykach, Whale Alert i przepływach ETF BTC — obraz jest niepełny.
+**Za spokojem:** nie widać ryzyka gwałtownego spadku o 10% i więcej, dźwignia maleje, sieć Solana działa bez incydentów, a w weekend nie ma sesji ETF ani ważnych danych makro. **Przeciw spokojowi (dla hodlera warte obserwacji):** cena jest pod kosztem LTH, stablecoiny na Solanie ubywają, ETF SOL stoi na zerze i ETF BTC straciły w tygodniu 902 mln $ (piątek +12,55 mln $). Wieloryby nie przesyłają dużych kwot na giełdy, a analitycy są podzieleni: van de Poppe i Ali Martinez widzą oznaki końca korekty/akumulacji, Rekt Capital nadal ostrzega przed zejściem pod 46 300 $.
 
-**Warunki zmiany obrazu — BTC:** zamknięcie dnia nad **46,6 tys. $** i **47,4 tys. $** wzmocniłoby odbicie (kolejne poziomy 48,0–48,75 tys. i 49,76 tys. $). Zejście pod **46,1 tys. $** i **45,7 tys. $** otwierałoby drogę do **44,9–45,4 tys. $** i **43,8 tys. $**. **SOL:** utrzymanie **57,7 $** zostawia szansę na **62,4–63,3 $**; pod **53,9–54,6 $** w grze jest **52,1–52,9 $**. Największe wydarzenie tygodnia to **inflacja PCE w USA, 23.12, 14:30 CET**, a potem świąteczny, słaby handel.
+**Warunki zmiany obrazu — BTC:** zamknięcie dnia nad **46,6 tys. $** i **47,4 tys. $** wzmocniłoby odbicie (kolejne poziomy 48,0–48,75 tys. i 49,76 tys. $). Zejście pod **46,1 tys. $** i **45,7 tys. $** otwierałoby drogę do **44,9–45,4 tys. $** i **43,8 tys. $**. **SOL:** utrzymanie **57,7 $** zostawia szansę na **62,4–63,3 $**; pod **53,9–54,6 $** w grze jest **52,1–52,9 $**. Największe wydarzenie tygodnia to **inflacja PCE i PKB w USA, 23.12, 14:30 CET**, a potem świąteczna, niska płynność 24–25.12 (skrócona sesja w Wigilię, giełdy USA zamknięte 25.12, brak sesji ETF).
 
 Dla hodlera, który czasem rozważa sprzedaż części i odkupienie taniej, a czasem woli nic nie robić: dzisiejsze dane nie pokazują ryzyka gwałtownej kaskady, ale też nie dają nowego, mocnego impulsu. To tylko opis faktów i warunków, nie porada.
 
